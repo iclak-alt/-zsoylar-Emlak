@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Özsoylar Emlak | İlanlar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">Ö</span>
+        <span>Özsoylar Emlak</span>
+      </a>
+
+      <form class="search-box" onsubmit="return false;">
+        <input id="searchInput" type="search" placeholder="İlan Ara: Zaten iki tane var" />
+        <button type="button" onclick="filterListings()">Ara</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Güvenilir emlak ilanları</p>
+        <h1>Ev ilanları</h1>
+        <p>Özsoylar Emlak Sizi Düşünüyor</p>
+      </div>
+      <div class="hero-badge">2 aktif ilan</div>
+    </section>
+
+    <section class="toolbar">
+      <h2>İlan Listesi</h2>
+      <p>Aileniz için değil, sadece sizin için...</p>
+    </section>
+
+    <section class="listing-list" id="listingList">
+      <article class="listing-card" data-search="eski uygun fiyatlı müstakil ev ankara altındağ 2+1 95 m2">
+        <a href="eski-ev.html" class="listing-image">
+          <img src="images/eski-ev-1.jpg" alt="Eski ve uygun fiyatlı ev" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+        </a>
+
+        <div class="listing-content">
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: İlan başlığı -->
+          <h3><a href="eski-ev.html">İncek'te Kalabileceğiniz Ev</a></h3>
+
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: Fiyat -->
+          <p class="price">12.000 TL</p>
+
+          <div class="facts">
+            <!-- BURAYI DÜZENLEYEBİLİRSİN: Konum, oda, metrekare -->
+            <span>📍 Ankara / Gölbaşı,İncek</span>
+            <span>1+0</span>
+            <span>28 m²</span>
+          </div>
+
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: Kısa açıklama -->
+          <p class="description">
+            Çok tadilat istemeyen bütçe dostu ev.
+          </p>
+
+          <a href="eski-ev.html" class="detail-button">İlanı İncele</a>
+        </div>
+      </article>
+
+      <article class="listing-card" data-search="yeni pahalı lüks daire istanbul kadıköy 4+1 180 m2">
+        <a href="yeni-ev.html" class="listing-image">
+          <img src="images/yeni-ev-1.jpg" alt="Yeni ve pahalı ev" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+        </a>
+
+        <div class="listing-content">
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: İlan başlığı -->
+          <h3><a href="yeni-ev.html">İncek'te Alamayacağınız Ev</a></h3>
+
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: Fiyat -->
+          <p class="price">4.750.000 TL</p>
+
+          <div class="facts">
+            <!-- BURAYI DÜZENLEYEBİLİRSİN: Konum, oda, metrekare -->
+            <span>📍 Ankara /Gölbaşı,İncek</span>
+            <span>1+0</span>
+            <span>49 m²</span>
+          </div>
+
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: Kısa açıklama -->
+          <p class="description">
+            Ferah, küçük ama lüks
+          </p>
+
+          <a href="yeni-ev.html" class="detail-button">İlanı İncele</a>
+        </div>
+      </article>
+    </section>
+
+    <p id="emptyMessage" class="empty-message">Aramanıza uygun ilan bulunamadı.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Özsoylar Emlak</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İncek'te Kalabileceğiniz Ev | Özsoylar Emlak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">Ö</span>
+        <span>Özsoylar Emlak</span>
+      </a>
+      <a href="index.html" class="back-link">← Tüm İlanlar</a>
+    </div>
+  </header>
+
+  <main class="container page detail-page">
+    <nav class="breadcrumb">
+      <a href="index.html">Ana Sayfa</a> / <span>İncek'te Kalabileceğiniz Ev</span>
+    </nav>
+
+    <section class="detail-layout">
+      <div class="gallery">
+        <div class="main-photo">
+          <img id="mainPhoto" src="images/eski-ev-1.jpg" alt="İncek'te Kalabileceğiniz Ev" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+        </div>
+
+        <div class="thumbs">
+          <button class="thumb active" onclick="changePhoto('images/eski-ev-1.jpg', this)">
+            <img src="images/eski-ev-1.jpg" alt="Eski ev fotoğraf 1" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/eski-ev-2.jpg', this)">
+            <img src="images/eski-ev-2.jpg" alt="Eski ev fotoğraf 2" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/eski-ev-3.jpg', this)">
+            <img src="images/eski-ev-3.jpg" alt="Eski ev fotoğraf 3" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/eski-ev-4.jpg', this)">
+            <img src="images/eski-ev-4.jpg" alt="Eski ev fotoğraf 4" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/eski-ev-5.jpg', this)">
+            <img src="images/eski-ev-5.jpg" alt="Eski ev fotoğraf 5" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/eski-ev-6.jpg', this)">
+            <img src="images/eski-ev-6.jpg" alt="Eski ev fotoğraf 6" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+        </div>
+      </div>
+
+      <aside class="detail-panel">
+        <!-- BURAYI DÜZENLEYEBİLİRSİN: İlan başlığı -->
+        <h1>İncek'te Kalabileceğiniz Ev</h1>
+
+        <!-- BURAYI DÜZENLEYEBİLİRSİN: Fiyat -->
+        <p class="detail-price">12.000 TL</p>
+
+        <div class="info-table">
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: İlan bilgileri -->
+          <div><strong>Konum</strong><span>Ankara / Gölbaşı,İncek</span></div>
+          <div><strong>Oda Sayısı</strong><span>1+0</span></div>
+          <div><strong>Metrekare</strong><span>28 m²</span></div>
+          <div><strong>Bina Yaşı</strong><span>35</span></div>
+          <div><strong>Kat Bilgisi</strong><span>2</span></div>
+          <div><strong>Isıtma</strong><span>Merkezi Isıtma</span></div>
+        </div>
+
+        <button class="contact-button">Özsoylar Emlak ile İletişime Geç</button>
+      </aside>
+    </section>
+
+    <section class="description-box">
+      <h2>İlan Açıklaması</h2>
+      <!-- BURAYI DÜZENLEYEBİLİRSİN: Uzun ilan açıklaması -->
+      <p>Kiralık 1+0 daire. Ufak bir böcek sorunu var. Merkezi doğalgaz sistemi var. Banyosu 20 sene önce yenilenmiştir. Harika konumda. Atılım Üniversitesine 5 dakikada ulaşım. Metroya 1 saat mesafede. </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Özsoylar Emlak</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İncek'te Alamayacağınız Ev | Özsoylar Emlak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">Ö</span>
+        <span>Özsoylar Emlak</span>
+      </a>
+      <a href="index.html" class="back-link">← Tüm İlanlar</a>
+    </div>
+  </header>
+
+  <main class="container page detail-page">
+    <nav class="breadcrumb">
+      <a href="index.html">Ana Sayfa</a> / <span>İncek'te Alamayacağınız Ev</span>
+    </nav>
+
+    <section class="detail-layout">
+      <div class="gallery">
+        <div class="main-photo">
+          <img id="mainPhoto" src="images/yeni-ev-1.jpg" alt="İncek'te Alamayacağınız Ev" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+        </div>
+
+        <div class="thumbs">
+          <button class="thumb active" onclick="changePhoto('images/yeni-ev-1.jpg', this)">
+            <img src="images/yeni-ev-1.jpg" alt="Yeni ev fotoğraf 1" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/yeni-ev-2.jpg', this)">
+            <img src="images/yeni-ev-2.jpg" alt="Yeni ev fotoğraf 2" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/yeni-ev-3.jpg', this)">
+            <img src="images/yeni-ev-3.jpg" alt="Yeni ev fotoğraf 3" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+          <button class="thumb" onclick="changePhoto('images/yeni-ev-4.jpg', this)">
+            <img src="images/yeni-ev-4.jpg" alt="Yeni ev fotoğraf 4" onerror="this.src=''; this.parentElement.classList.add('image-missing');" />
+          </button>
+        </div>
+      </div>
+
+      <aside class="detail-panel">
+        <!-- BURAYI DÜZENLEYEBİLİRSİN: İlan başlığı -->
+        <h1>İncek'te Alamayacağınız Ev</h1>
+
+        <!-- BURAYI DÜZENLEYEBİLİRSİN: Fiyat -->
+        <p class="detail-price">4.750.000 TL</p>
+
+        <div class="info-table">
+          <!-- BURAYI DÜZENLEYEBİLİRSİN: İlan bilgileri -->
+          <div><strong>Konum</strong><span>Ankara / Gölbaşı,İncek</span></div>
+          <div><strong>Oda Sayısı</strong><span>1+0</span></div>
+          <div><strong>Metrekare</strong><span>49 m²</span></div>
+          <div><strong>Bina Yaşı</strong><span>0</span></div>
+          <div><strong>Kat Bilgisi</strong><span>5</span></div>
+          <div><strong>Isıtma</strong><span>Yerden Isıtma</span></div>
+        </div>
+
+        <button class="contact-button">Özsoylar Emlak ile İletişime Geç</button>
+      </aside>
+    </section>
+
+    <section class="description-box">
+      <h2>İlan Açıklaması</h2>
+      <!-- BURAYI DÜZENLEYEBİLİRSİN: Uzun ilan açıklaması -->
+      <p>Hiç kullanılmamış yepyeni sıfırından farkı yoktur. Hacı Bayram Veli Üniversitesi Gölbaşı Kampüsü'ne otobüsle 1 aktarma ile 105 dakika mesafede. Mogan Gölüne arabayla mesafesi 10 dakika. Anahtar teslim.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Özsoylar Emlak</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
